@@ -1,0 +1,78 @@
+== 1. 实际加载的模块
+cau              /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_9_cau/cau.py  md5=90c9ce9eb7a52ed699013ed62da1d3c9
+decouple         /data/datasets/zpz/warehouse/TSA/诊断/2612091358_评分授权解耦/decouple.py  md5=d8506334dc8dc5438805b249f9a0d8cf
+run              /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/run.py  md5=199a7cd926c808212f273092f452dff7
+bcore            /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/bcore/__init__.py  md5=d41d8cd98f00b204e9800998ecf8427e
+bcore.method     /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/bcore/method.py  md5=e0fb4ad376f539bd852e7906302efdc2
+bcore.data       /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/bcore/data.py  md5=eb3d285bf47dfe1415d4f420e2dc49f7
+bcore.backbones  /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/bcore/backbones.py  md5=466884a4c91454c748673e59b89d248a
+bcore.flow       /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix/bcore/flow.py  md5=26954001115bc014bf36a9687b102a78
+cau.DC is decouple: True  cau.M is bcore.method: True
+decouple.VER_DIR = /data/datasets/zpz/warehouse/TSA/baselines/A1/B5_8_leanfix
+
+== 2. B5_8 运行文件 vs FROZEN_md5.txt vs 诊断副本
+./bcore/__init__.py      frozen=d41d8cd98f00b204e9800998ecf8427e live=d41d8cd98f00b204e9800998ecf8427e 一致=True  诊断副本一致=True
+./bcore/backbones.py     frozen=466884a4c91454c748673e59b89d248a live=466884a4c91454c748673e59b89d248a 一致=True  诊断副本一致=True
+./bcore/data.py          frozen=eb3d285bf47dfe1415d4f420e2dc49f7 live=eb3d285bf47dfe1415d4f420e2dc49f7 一致=True  诊断副本一致=True
+./bcore/flow.py          frozen=26954001115bc014bf36a9687b102a78 live=26954001115bc014bf36a9687b102a78 一致=True  诊断副本一致=True
+./bcore/method.py        frozen=e0fb4ad376f539bd852e7906302efdc2 live=e0fb4ad376f539bd852e7906302efdc2 一致=True  诊断副本一致=True
+./run.py                 frozen=199a7cd926c808212f273092f452dff7 live=199a7cd926c808212f273092f452dff7 一致=True  诊断副本一致=True
+实际加载的 B5_8 文件都在冻结清单内: True ['bcore/backbones.py', 'bcore/data.py', 'bcore/flow.py', 'bcore/method.py', 'run.py']
+B5_9_cau/cau.py md5=90c9ce9eb7a52ed699013ed62da1d3c9  诊断副本一致=True
+B5_9_cau/run_cau.py md5=3215a0c3b2ca34c887ba698c962b65dd  诊断副本一致=True
+decouple.py md5=d8506334dc8dc5438805b249f9a0d8cf
+
+== 3. 运行时对 B5_8 的改写（猴子补丁 / 覆盖）
+M.log_amplitude 被替换为截获版: True （只截获输出，数值原样返回）
+CAU 的方法解析顺序: ['CAU', 'Scored', 'PolicyB58', 'B58', 'object']
+  calibrate  由 decouple.Scored 提供
+  adapt      由 decouple.Scored 提供
+  _witness   由 decouple.Scored 提供
+  _evidence  由 decouple.Scored 提供
+  _recon     由 decouple.Scored 提供
+  score      由 bcore.method.B58 提供
+
+== 4. PolicyB58.calibrate / adapt 与 B5_8 原方法的逐行差异（忽略注释与空行）
+-- calibrate：27 行差异
+-    self.flow = OrderPreservingFlow(torch.quantile(sub, 0.001, 0).to(dev), torch.quantile(sub, 0.999, 0).to(dev), FLOW_K).to(dev)
+-    self.flow_opt = torch.optim.Adam(self.flow.parameters(), lr=FLOW_LR)
+-    self.cw = DependenceWitness(tr_pts, dev)
++    self.flow = M.OrderPreservingFlow(torch.quantile(sub, 0.001, 0).to(dev), torch.quantile(sub, 0.999, 0).to(dev), M.FLOW_K).to(dev)
++    self.flow_opt = torch.optim.Adam(self.flow.parameters(), lr=M.FLOW_LR)
++    self.cw = M.DependenceWitness(tr_pts, dev)
+-    vt = log_amplitude(self._segs(tr_d, torch.arange(SEG - 1, len(tr_d), device=dev)))
+-    vv = log_amplitude(self._segs(va_pts, torch.arange(SEG - 1, len(va_pts), device=dev)))
++    vt = M.log_amplitude(self._segs(tr_d, torch.arange(SEG - 1, len(tr_d), device=dev)))
++    vv = M.log_amplitude(self._segs(va_pts, torch.arange(SEG - 1, len(va_pts), device=dev)))
+-    self.v_lo, self.v_hi = _q(Dv, 1 - W_Q), _q(Dv, W_Q)
+-    L = torch.stack([batch_level(train[i:i + B].to(dev)) for i in range(0, len(train) - B + 1, B)])
++    self.v_lo, self.v_hi = M._q(Dv, 1 - M.W_Q), M._q(Dv, M.W_Q)
++    L = torch.stack([M.batch_level(train[i:i + B].to(dev)) for i in range(0, len(train) - B + 1, B)])
+-    mk = lambda: Follower(L[-1], sd0)
++    mk = lambda: M.Follower(L[-1], sd0)
++    self.sd0_ = sd0
++    if self.policy in ('U1', 'U2'):
++        self._fit_policy(train, val, sd0, tr_d, vt, va_pts, vv)
+-            R.append((window_level(x, self.tail) - F.m).abs() / F.sd)
+-        F.update(batch_level(x), Wv[i]['a'])
+-    self.z = _q(torch.cat(R), 0.99) if R else torch.full((self.n_var,), 3.0, device=dev)
++            R.append((M.window_level(x, self.tail) - F.m).abs() / F.sd)
++        self._follow(F, x, Wv[i], record=False)                           # 原：F.update(batch_level(x), Wv[i]['a'])
++    self.z = M._q(torch.cat(R), 0.99) if R else torch.full((self.n_var,), 3.0, device=dev)
+-        self.F.update(batch_level(x), Wv[i]['a']); self._set_offset()
++        self._follow(self.F, x, Wv[i]); self._set_offset()                 # 原：self.F.update(batch_level(x), Wv[i]['a'])
+-- adapt：4 行差异
+-    self._admit(x, self._w)                                    # B4：坐标视角授权动态视角
+-    self.F.update(batch_level(x), a)                           # M2：动态视角授权坐标视角
++    self._admit(x, self._w)
++    self._follow(self.F, x, self._w)                                       # 原：self.F.update(batch_level(x), a)
+
+== 5. 版本目录之外的运行依赖（不在 B5_8 / B5_9 版本内）
+/data/datasets/zpz/warehouse/TSA/诊断/2612091358_评分授权解耦/decouple.py  md5=d8506334dc8dc5438805b249f9a0d8cf
+/data/datasets/zpz/warehouse/TSA/benchmark/code/tslib_bb.py  md5=685639da994548d4a98fdda953440185
+/data/datasets/zpz/warehouse/TSA/baselines/_shared/third_party/CANDI_backbone/models/mlp/modeling_mlp.py  md5=8603705c41b2232baad9be78cc4a43b7
+/data/datasets/zpz/warehouse/TSA/baselines/_shared/third_party/CANDI_backbone/models/timesnet/modeling_timesnet.py  md5=9bbdcfe1e863fb9e035921a6bb78d91c
+/data/datasets/zpz/warehouse/TSA/baselines/_shared/third_party/CANDI_backbone/config.py  md5=86bbe7a170ce33cb15d8f72aee8726d2
+/data/datasets/zpz/warehouse/TSA/baselines/Time-Series-Library/models/PatchTST.py  md5=4bbc7a89417be29321e7b837cecc86ab
+/data/datasets/zpz/warehouse/TSA/baselines/Time-Series-Library/models/iTransformer.py  md5=145d48230fc7f050ef0a5b957b461b6b
+预训练骨干权重根目录: /data/datasets/zpz/warehouse/TSA/results/_backbones （环境变量 BCODE_BACKBONES 可改）；数据根目录: /data/datasets/zpz/warehouse/TSA/data/03_Public
