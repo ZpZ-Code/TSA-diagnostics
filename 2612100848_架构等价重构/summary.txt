@@ -1,0 +1,174 @@
+== 锁步等价：每个（任务, 设备）是否全部比较项逐位相同（排除"因果/"布局对照项）
+                                   比较项数  有差异项数  最大差   批数                           非确定性算子    秒
+设备   任务                                                                                       
+cpu  GECCO_GECCO_ITRANSFORMER        46      0  0.0  478                                    87
+     GECCO_GECCO_MLP                 46      0  0.0  478                                    29
+     GECCO_GECCO_PATCHTST            46      0  0.0  478                                   500
+     PSM_PSM_ITRANSFORMER            46      0  0.0  344                                   136
+     PSM_PSM_MLP                     46      0  0.0  344                                    50
+     PSM_PSM_PATCHTST                46      0  0.0  344                                   916
+     PUMP_PUMP_ITRANSFORMER          46      0  0.0  561                                   323
+     PUMP_PUMP_MLP                   46      0  0.0  561                                    82
+     SMD_machine-1-1_ITRANSFORMER    46      0  0.0  112                                    75
+     SMD_machine-1-1_MLP             46      0  0.0  112                                    21
+     SMD_machine-1-1_PATCHTST        46      0  0.0  112                                   547
+     SWaT_SWaT_MLP                   46      0  0.0  352                                   106
+cuda GECCO_GECCO_ITRANSFORMER        46      0  0.0  478  median CUDA with indices output   83
+     GECCO_GECCO_MLP                 46      0  0.0  478  median CUDA with indices output   70
+     GECCO_GECCO_PATCHTST            46      0  0.0  478  median CUDA with indices output   92
+     GECCO_GECCO_TIMESNET            46      0  0.0  478  median CUDA with indices output  654
+     PSM_PSM_ITRANSFORMER            46      0  0.0  344  median CUDA with indices output   64
+     PSM_PSM_MLP                     46      0  0.0  344  median CUDA with indices output   38
+     PSM_PSM_PATCHTST                46      0  0.0  344  median CUDA with indices output   77
+     PSM_PSM_TIMESNET                46      0  0.0  344  median CUDA with indices output  394
+     PUMP_PUMP_ITRANSFORMER          46      0  0.0  561  median CUDA with indices output   74
+     PUMP_PUMP_MLP                   46      0  0.0  561  median CUDA with indices output   56
+     PUMP_PUMP_PATCHTST              46      0  0.0  561  median CUDA with indices output   94
+     PUMP_PUMP_TIMESNET              46      0  0.0  561  median CUDA with indices output  635
+     SMD_machine-1-1_ITRANSFORMER    46      0  0.0  112  median CUDA with indices output   19
+     SMD_machine-1-1_MLP             46      0  0.0  112  median CUDA with indices output    9
+     SMD_machine-1-1_PATCHTST        46      0  0.0  112  median CUDA with indices output   20
+     SMD_machine-1-1_TIMESNET        46      0  0.0  112  median CUDA with indices output  201
+     SWaT_SWaT_ITRANSFORMER          46      0  0.0  352  median CUDA with indices output   73
+     SWaT_SWaT_MLP                   46      0  0.0  352  median CUDA with indices output   56
+     SWaT_SWaT_PATCHTST              46      0  0.0  352  median CUDA with indices output  119
+     SWaT_SWaT_TIMESNET              46      0  0.0  352  median CUDA with indices output  408
+
+== 比较项清单（任一任务出现差异的项）
+无
+
+比较项： 授权/G2评分授权 ã, 授权/振幅→跟随器 a, 授权/水平→振幅区间扩展, 授权/相依→保序流学习权重, 标定/CDF参照, 标定/sd0, 标定/z, 标定/保序流定义域lo, 标定/保序流段宽w, 标定/振幅区间v_hi, 标定/振幅区间v_lo, 标定/水平范围hi_b, 标定/水平范围lo_b, 标定/相依阈值τ, 标定/精度矩阵P, 标定/训练尾部授权, 标定/通道筛选keep, 标定/验证窗口分数, 标定/验证逐通道分数, 状态/Adam(β), 状态/Adam(θ), 状态/lead, 状态/offset, 状态/prev_auth, 状态/保序流β, 状态/保序流θ, 状态/动态振幅区间hi, 状态/动态振幅区间lo, 状态/历史缓冲hist, 状态/学习比例日志, 状态/批计数t, 状态/跟随器inn, 状态/跟随器m, 状态/跟随器prev, 状态/跟随器sd, 纯度/重复observe+score, 见证/振幅 区间hi, 见证/振幅 区间lo, 见证/振幅 整批均值vm, 见证/振幅 无完整历史窗口数, 见证/振幅 逐窗口对数振幅, 见证/水平 dl², 见证/相依 窗口残差, 评分/R, 评分/窗口分数, 评分/逐通道分数
+
+== G2 前缀因果
+                                   G2前缀授权翻转  G2前缀分数最大差    R前缀最大差  G0前缀授权翻转  G0前缀分数最大差
+设备   任务                                                                              
+cpu  GECCO_GECCO_ITRANSFORMER             0   0.000000  0.000000      1980   0.000000
+     GECCO_GECCO_MLP                      0   0.000000  0.000000      1980   0.000000
+     GECCO_GECCO_PATCHTST                 0   0.000000  0.000000      1980   0.000000
+     PSM_PSM_ITRANSFORMER                 0   0.000000  0.000000      3411   0.000000
+     PSM_PSM_MLP                          0   0.000000  0.000000      3414   0.000000
+     PSM_PSM_PATCHTST                     0   0.000000  0.000000      3411   0.000000
+     PUMP_PUMP_ITRANSFORMER               0   0.000000  0.000000      4551  20.299206
+     PUMP_PUMP_MLP                        0   0.000000  0.000000      4557  29.670053
+     SMD_machine-1-1_ITRANSFORMER         0   0.000000  0.000000     26458   0.013515
+     SMD_machine-1-1_MLP                  0   0.000000  0.000000     26562   4.673445
+     SMD_machine-1-1_PATCHTST             0   0.000000  0.000000     26458   0.013515
+     SWaT_SWaT_MLP                        0   0.000000  0.000000     33101   1.000000
+cuda GECCO_GECCO_ITRANSFORMER             0   0.000000  0.000000      1980   0.000000
+     GECCO_GECCO_MLP                      0   0.000000  0.000000      1980   0.000000
+     GECCO_GECCO_PATCHTST                 0   0.000000  0.000000      1980   0.000000
+     GECCO_GECCO_TIMESNET                 0   0.000000  0.000000      1980   0.000000
+     PSM_PSM_ITRANSFORMER                 0   0.000000  0.000000      3411   0.000000
+     PSM_PSM_MLP                          0   0.000000  0.000000      3414   0.000000
+     PSM_PSM_PATCHTST                     0   0.000000  0.000000      3411   0.000000
+     PSM_PSM_TIMESNET                     0   0.000000  0.000000      3414   0.000000
+     PUMP_PUMP_ITRANSFORMER               0   0.000000  0.000000      4551  20.299206
+     PUMP_PUMP_MLP                        0   0.000000  0.000000      4557  29.670053
+     PUMP_PUMP_PATCHTST                   0   0.000000  0.000000      4551  20.299206
+     PUMP_PUMP_TIMESNET                   0   0.000000  0.000000      4557  29.670053
+     SMD_machine-1-1_ITRANSFORMER         0   0.000000  0.000000     21506   0.013515
+     SMD_machine-1-1_MLP                  0   0.000000  0.000000     21610   4.673446
+     SMD_machine-1-1_PATCHTST             0   0.000000  0.000000     21506   0.013515
+     SMD_machine-1-1_TIMESNET             0   0.052028  0.052028     21610   4.673446
+     SWaT_SWaT_ITRANSFORMER               0   0.000000  0.000000     31334   1.000000
+     SWaT_SWaT_MLP                        0   0.000000  0.000000     31550   1.000000
+     SWaT_SWaT_PATCHTST                   0   0.000000  0.000000     31334   1.000000
+     SWaT_SWaT_TIMESNET                   0   0.000000  0.000000     31550   1.000000
+
+== 窗口分数差异
+  数据集           骨干            比较  逐位相同    测试分数最大相对差
+GECCO          MLP    锁步重构-锁步原实现  True 0.000000e+00
+GECCO          MLP 重构正式入口-历史导出D0 False 1.177012e-05
+GECCO          MLP 历史导出S1-历史导出D0 False 2.626787e-06
+GECCO          MLP   重构正式入口-锁步重构 False 1.072924e-05
+GECCO     TIMESNET    锁步重构-锁步原实现  True 0.000000e+00
+GECCO     TIMESNET 重构正式入口-历史导出D0 False 1.287564e-03
+GECCO     TIMESNET 历史导出S1-历史导出D0 False 7.425591e-04
+GECCO     TIMESNET   重构正式入口-锁步重构 False 6.583304e-04
+GECCO     PATCHTST    锁步重构-锁步原实现  True 0.000000e+00
+GECCO     PATCHTST 重构正式入口-历史导出D0 False 1.652814e-04
+GECCO     PATCHTST 历史导出S1-历史导出D0 False 1.536589e-04
+GECCO     PATCHTST   重构正式入口-锁步重构 False 1.277191e-04
+GECCO ITRANSFORMER    锁步重构-锁步原实现  True 0.000000e+00
+GECCO ITRANSFORMER 重构正式入口-历史导出D0 False 2.445160e-03
+GECCO ITRANSFORMER 历史导出S1-历史导出D0 False 1.617397e-03
+GECCO ITRANSFORMER   重构正式入口-锁步重构 False 5.033668e-04
+ PUMP          MLP    锁步重构-锁步原实现  True 0.000000e+00
+ PUMP          MLP 重构正式入口-历史导出D0 False 6.154744e-06
+ PUMP          MLP 历史导出S1-历史导出D0 False 5.162939e-05
+ PUMP          MLP   重构正式入口-锁步重构 False 5.133993e-05
+ PUMP     TIMESNET    锁步重构-锁步原实现  True 0.000000e+00
+ PUMP     TIMESNET 重构正式入口-历史导出D0 False 2.266854e-04
+ PUMP     TIMESNET 历史导出S1-历史导出D0 False 2.776070e-04
+ PUMP     TIMESNET   重构正式入口-锁步重构 False 2.396354e-04
+ PUMP     PATCHTST    锁步重构-锁步原实现  True 0.000000e+00
+ PUMP     PATCHTST 重构正式入口-历史导出D0 False 1.398059e-04
+ PUMP     PATCHTST 历史导出S1-历史导出D0 False 1.409898e-04
+ PUMP     PATCHTST   重构正式入口-锁步重构 False 1.118893e-04
+ PUMP ITRANSFORMER    锁步重构-锁步原实现  True 0.000000e+00
+ PUMP ITRANSFORMER 重构正式入口-历史导出D0 False 4.994972e-04
+ PUMP ITRANSFORMER 历史导出S1-历史导出D0 False 1.384870e-03
+ PUMP ITRANSFORMER   重构正式入口-锁步重构 False 4.761849e-04
+  SMD          MLP    锁步重构-锁步原实现  True 0.000000e+00
+  SMD          MLP 重构正式入口-历史导出D0 False 8.042568e-07
+  SMD          MLP 历史导出S1-历史导出D0 False 8.945700e-07
+  SMD          MLP   重构正式入口-锁步重构 False 8.686806e-07
+  SMD     TIMESNET    锁步重构-锁步原实现  True 0.000000e+00
+  SMD     TIMESNET 重构正式入口-历史导出D0 False 1.171225e-04
+  SMD     TIMESNET 历史导出S1-历史导出D0 False 1.029397e-04
+  SMD     TIMESNET   重构正式入口-锁步重构 False 1.403030e-04
+  SMD     PATCHTST    锁步重构-锁步原实现  True 0.000000e+00
+  SMD     PATCHTST 重构正式入口-历史导出D0 False 1.822441e-04
+  SMD     PATCHTST 历史导出S1-历史导出D0 False 1.818788e-04
+  SMD     PATCHTST   重构正式入口-锁步重构 False 1.855316e-04
+  SMD ITRANSFORMER    锁步重构-锁步原实现  True 0.000000e+00
+  SMD ITRANSFORMER 重构正式入口-历史导出D0 False 3.871312e-05
+  SMD ITRANSFORMER 历史导出S1-历史导出D0 False 4.003251e-05
+  SMD ITRANSFORMER   重构正式入口-锁步重构 False 4.752549e-05
+  PSM          MLP    锁步重构-锁步原实现  True 0.000000e+00
+  PSM          MLP 重构正式入口-历史导出D0 False 8.546788e-06
+  PSM          MLP 历史导出S1-历史导出D0 False 5.461043e-06
+  PSM          MLP   重构正式入口-锁步重构 False 6.854343e-06
+  PSM     TIMESNET    锁步重构-锁步原实现  True 0.000000e+00
+  PSM     TIMESNET 重构正式入口-历史导出D0 False 2.210599e-04
+  PSM     TIMESNET 历史导出S1-历史导出D0 False 2.699874e-04
+  PSM     TIMESNET   重构正式入口-锁步重构 False 1.911838e-04
+  PSM     PATCHTST    锁步重构-锁步原实现  True 0.000000e+00
+  PSM     PATCHTST 重构正式入口-历史导出D0 False 2.657023e-04
+  PSM     PATCHTST 历史导出S1-历史导出D0 False 2.186636e-04
+  PSM     PATCHTST   重构正式入口-锁步重构 False 2.124092e-04
+  PSM ITRANSFORMER    锁步重构-锁步原实现  True 0.000000e+00
+  PSM ITRANSFORMER 重构正式入口-历史导出D0 False 2.599002e-04
+  PSM ITRANSFORMER 历史导出S1-历史导出D0 False 2.321350e-04
+  PSM ITRANSFORMER   重构正式入口-锁步重构 False 3.387098e-04
+ SWaT          MLP    锁步重构-锁步原实现  True 0.000000e+00
+ SWaT          MLP 重构正式入口-历史导出D0 False 1.102230e-04
+ SWaT          MLP 历史导出S1-历史导出D0 False 1.896744e-03
+ SWaT          MLP   重构正式入口-锁步重构 False 1.809787e-03
+ SWaT     TIMESNET    锁步重构-锁步原实现  True 0.000000e+00
+ SWaT     TIMESNET 重构正式入口-历史导出D0 False 2.023293e-04
+ SWaT     TIMESNET 历史导出S1-历史导出D0 False 2.049906e-04
+ SWaT     TIMESNET   重构正式入口-锁步重构 False 2.339891e-04
+ SWaT     PATCHTST    锁步重构-锁步原实现  True 0.000000e+00
+ SWaT     PATCHTST 重构正式入口-历史导出D0 False 5.672587e-04
+ SWaT     PATCHTST 历史导出S1-历史导出D0 False 2.883361e-04
+ SWaT     PATCHTST   重构正式入口-锁步重构 False 3.762719e-03
+ SWaT ITRANSFORMER    锁步重构-锁步原实现  True 0.000000e+00
+ SWaT ITRANSFORMER 重构正式入口-历史导出D0 False 2.581506e-04
+ SWaT ITRANSFORMER 历史导出S1-历史导出D0 False 2.570039e-04
+ SWaT ITRANSFORMER   重构正式入口-锁步重构 False 4.092699e-04
+
+== 240 格逐格比较（四指标 × 三 α × 20 任务）
+              比较  格数  胜  负   平  完全相等    最大指标差
+   锁步重构 vs 锁步原实现 240  0  0 240   240 0.000000
+重构正式入口 vs 历史导出D0 240  0  0 240    92 0.000024
+历史导出S1 vs 历史导出D0 240  0  0 240    95 0.000062
+
+== 平均指标（α=1）
+        点AUROC  点AUPRC  点VUS_PR  点F1_alpha
+来源                                        
+历史导出D0  0.8886  0.5977   0.6319     0.4779
+历史导出S1  0.8886  0.5977   0.6319     0.4779
+重构正式入口  0.8886  0.5977   0.6319     0.4779
+锁步原实现   0.8886  0.5977   0.6319     0.4779
+锁步重构    0.8886  0.5977   0.6319     0.4779

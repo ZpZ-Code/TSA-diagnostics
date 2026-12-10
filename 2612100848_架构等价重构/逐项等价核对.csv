@@ -1,0 +1,1646 @@
+任务,设备,比较项,最大绝对差,差异批数,首个差异批,比较次数,批数,非确定性算子,秒
+GECCO_GECCO_ITRANSFORMER,cpu,标定/保序流定义域lo,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/保序流段宽w,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/CDF参照,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/通道筛选keep,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/精度矩阵P,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/相依阈值τ,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/振幅区间v_lo,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/振幅区间v_hi,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/水平范围lo_b,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/水平范围hi_b,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/sd0,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/z,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/训练尾部授权,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/验证窗口分数,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,标定/验证逐通道分数,0.0,0,,1,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/跟随器m,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/跟随器sd,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/跟随器prev,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/跟随器inn,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/动态振幅区间lo,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/动态振幅区间hi,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/历史缓冲hist,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/lead,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/offset,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/保序流θ,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/保序流β,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/Adam(θ),0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/Adam(β),0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/prev_auth,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/批计数t,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,状态/学习比例日志,0.0,0,,479,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,因果/基准切窗与原批分数,0.0,0,,3,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,纯度/重复observe+score,0.0,0,,3,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/振幅 无完整历史窗口数,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/振幅 整批均值vm,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/振幅 区间lo,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/振幅 区间hi,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,授权/振幅→跟随器 a,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,授权/G2评分授权 ã,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,授权/水平→振幅区间扩展,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/水平 dl²,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,见证/相依 窗口残差,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,授权/相依→保序流学习权重,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,评分/R,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,评分/逐通道分数,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cpu,评分/窗口分数,0.0,0,,478,478,,87
+GECCO_GECCO_ITRANSFORMER,cuda,标定/保序流定义域lo,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/保序流段宽w,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/CDF参照,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/通道筛选keep,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/精度矩阵P,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/相依阈值τ,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/振幅区间v_lo,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/振幅区间v_hi,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/水平范围lo_b,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/水平范围hi_b,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/sd0,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/z,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/训练尾部授权,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/验证窗口分数,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,标定/验证逐通道分数,0.0,0,,1,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/跟随器m,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/跟随器sd,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/跟随器prev,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/跟随器inn,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/动态振幅区间lo,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/动态振幅区间hi,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/历史缓冲hist,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/lead,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/offset,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/保序流θ,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/保序流β,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/Adam(θ),0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/Adam(β),0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/prev_auth,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/批计数t,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,状态/学习比例日志,0.0,0,,479,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,因果/基准切窗与原批分数,0.0,0,,3,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,纯度/重复observe+score,0.0,0,,3,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/振幅 无完整历史窗口数,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/振幅 整批均值vm,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/振幅 区间lo,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/振幅 区间hi,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,授权/振幅→跟随器 a,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,授权/G2评分授权 ã,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,授权/水平→振幅区间扩展,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/水平 dl²,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,见证/相依 窗口残差,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,授权/相依→保序流学习权重,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,评分/R,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,评分/逐通道分数,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_ITRANSFORMER,cuda,评分/窗口分数,0.0,0,,478,478,median CUDA with indices output,83
+GECCO_GECCO_MLP,cpu,标定/保序流定义域lo,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/保序流段宽w,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/CDF参照,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/通道筛选keep,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/精度矩阵P,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/相依阈值τ,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/振幅区间v_lo,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/振幅区间v_hi,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/水平范围lo_b,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/水平范围hi_b,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/sd0,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/z,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/训练尾部授权,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/验证窗口分数,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,标定/验证逐通道分数,0.0,0,,1,478,,29
+GECCO_GECCO_MLP,cpu,状态/跟随器m,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/跟随器sd,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/跟随器prev,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/跟随器inn,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/动态振幅区间lo,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/动态振幅区间hi,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/历史缓冲hist,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/lead,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/offset,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/保序流θ,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/保序流β,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/Adam(θ),0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/Adam(β),0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/prev_auth,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/批计数t,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,状态/学习比例日志,0.0,0,,479,478,,29
+GECCO_GECCO_MLP,cpu,因果/基准切窗与原批分数,0.0,0,,3,478,,29
+GECCO_GECCO_MLP,cpu,纯度/重复observe+score,0.0,0,,3,478,,29
+GECCO_GECCO_MLP,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/振幅 无完整历史窗口数,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/振幅 整批均值vm,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/振幅 区间lo,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/振幅 区间hi,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,授权/振幅→跟随器 a,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,授权/G2评分授权 ã,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,授权/水平→振幅区间扩展,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/水平 dl²,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,见证/相依 窗口残差,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,授权/相依→保序流学习权重,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,评分/R,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,评分/逐通道分数,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cpu,评分/窗口分数,0.0,0,,478,478,,29
+GECCO_GECCO_MLP,cuda,标定/保序流定义域lo,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/保序流段宽w,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/CDF参照,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/通道筛选keep,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/精度矩阵P,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/相依阈值τ,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/振幅区间v_lo,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/振幅区间v_hi,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/水平范围lo_b,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/水平范围hi_b,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/sd0,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/z,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/训练尾部授权,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/验证窗口分数,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,标定/验证逐通道分数,0.0,0,,1,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/跟随器m,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/跟随器sd,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/跟随器prev,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/跟随器inn,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/动态振幅区间lo,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/动态振幅区间hi,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/历史缓冲hist,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/lead,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/offset,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/保序流θ,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/保序流β,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/Adam(θ),0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/Adam(β),0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/prev_auth,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/批计数t,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,状态/学习比例日志,0.0,0,,479,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,因果/基准切窗与原批分数,0.0,0,,3,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,纯度/重复observe+score,0.0,0,,3,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/振幅 无完整历史窗口数,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/振幅 整批均值vm,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/振幅 区间lo,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/振幅 区间hi,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,授权/振幅→跟随器 a,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,授权/G2评分授权 ã,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,授权/水平→振幅区间扩展,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/水平 dl²,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,见证/相依 窗口残差,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,授权/相依→保序流学习权重,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,评分/R,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,评分/逐通道分数,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_MLP,cuda,评分/窗口分数,0.0,0,,478,478,median CUDA with indices output,70
+GECCO_GECCO_PATCHTST,cpu,标定/保序流定义域lo,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/保序流段宽w,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/CDF参照,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/通道筛选keep,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/精度矩阵P,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/相依阈值τ,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/振幅区间v_lo,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/振幅区间v_hi,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/水平范围lo_b,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/水平范围hi_b,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/sd0,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/z,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/训练尾部授权,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/验证窗口分数,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,标定/验证逐通道分数,0.0,0,,1,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/跟随器m,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/跟随器sd,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/跟随器prev,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/跟随器inn,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/动态振幅区间lo,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/动态振幅区间hi,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/历史缓冲hist,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/lead,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/offset,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/保序流θ,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/保序流β,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/Adam(θ),0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/Adam(β),0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/prev_auth,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/批计数t,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,状态/学习比例日志,0.0,0,,479,478,,500
+GECCO_GECCO_PATCHTST,cpu,因果/基准切窗与原批分数,0.0,0,,3,478,,500
+GECCO_GECCO_PATCHTST,cpu,纯度/重复observe+score,0.0,0,,3,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/振幅 无完整历史窗口数,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/振幅 整批均值vm,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/振幅 区间lo,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/振幅 区间hi,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,授权/振幅→跟随器 a,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,授权/G2评分授权 ã,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,授权/水平→振幅区间扩展,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/水平 dl²,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,见证/相依 窗口残差,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,授权/相依→保序流学习权重,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,评分/R,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,评分/逐通道分数,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cpu,评分/窗口分数,0.0,0,,478,478,,500
+GECCO_GECCO_PATCHTST,cuda,标定/保序流定义域lo,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/保序流段宽w,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/CDF参照,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/通道筛选keep,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/精度矩阵P,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/相依阈值τ,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/振幅区间v_lo,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/振幅区间v_hi,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/水平范围lo_b,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/水平范围hi_b,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/sd0,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/z,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/训练尾部授权,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/验证窗口分数,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,标定/验证逐通道分数,0.0,0,,1,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/跟随器m,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/跟随器sd,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/跟随器prev,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/跟随器inn,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/动态振幅区间lo,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/动态振幅区间hi,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/历史缓冲hist,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/lead,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/offset,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/保序流θ,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/保序流β,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/Adam(θ),0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/Adam(β),0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/prev_auth,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/批计数t,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,状态/学习比例日志,0.0,0,,479,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,因果/基准切窗与原批分数,0.0,0,,3,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,纯度/重复observe+score,0.0,0,,3,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/振幅 无完整历史窗口数,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/振幅 整批均值vm,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/振幅 区间lo,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/振幅 区间hi,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,授权/振幅→跟随器 a,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,授权/G2评分授权 ã,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,授权/水平→振幅区间扩展,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/水平 dl²,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,见证/相依 窗口残差,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,授权/相依→保序流学习权重,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,评分/R,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,评分/逐通道分数,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_PATCHTST,cuda,评分/窗口分数,0.0,0,,478,478,median CUDA with indices output,92
+GECCO_GECCO_TIMESNET,cuda,标定/保序流定义域lo,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/保序流段宽w,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/CDF参照,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/通道筛选keep,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/精度矩阵P,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/相依阈值τ,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/振幅区间v_lo,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/振幅区间v_hi,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/水平范围lo_b,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/水平范围hi_b,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/sd0,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/z,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/训练尾部授权,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/验证窗口分数,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,标定/验证逐通道分数,0.0,0,,1,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/跟随器m,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/跟随器sd,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/跟随器prev,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/跟随器inn,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/动态振幅区间lo,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/动态振幅区间hi,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/历史缓冲hist,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/lead,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/offset,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/保序流θ,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/保序流β,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/Adam(θ),0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/Adam(β),0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/prev_auth,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/批计数t,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,状态/学习比例日志,0.0,0,,479,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,因果/基准切窗与原批分数,0.0,0,,3,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,纯度/重复observe+score,0.0,0,,3,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/振幅 无完整历史窗口数,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/振幅 整批均值vm,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/振幅 区间lo,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/振幅 区间hi,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,授权/振幅→跟随器 a,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,授权/G2评分授权 ã,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,授权/水平→振幅区间扩展,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/水平 dl²,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,见证/相依 窗口残差,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,授权/相依→保序流学习权重,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,评分/R,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,评分/逐通道分数,0.0,0,,478,478,median CUDA with indices output,654
+GECCO_GECCO_TIMESNET,cuda,评分/窗口分数,0.0,0,,478,478,median CUDA with indices output,654
+PSM_PSM_ITRANSFORMER,cpu,标定/保序流定义域lo,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/保序流段宽w,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/CDF参照,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/通道筛选keep,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/精度矩阵P,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/相依阈值τ,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/振幅区间v_lo,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/振幅区间v_hi,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/水平范围lo_b,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/水平范围hi_b,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/sd0,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/z,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/训练尾部授权,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/验证窗口分数,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,标定/验证逐通道分数,0.0,0,,1,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/跟随器m,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/跟随器sd,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/跟随器prev,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/跟随器inn,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/动态振幅区间lo,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/动态振幅区间hi,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/历史缓冲hist,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/lead,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/offset,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/保序流θ,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/保序流β,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/Adam(θ),0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/Adam(β),0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/prev_auth,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/批计数t,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,状态/学习比例日志,0.0,0,,345,344,,136
+PSM_PSM_ITRANSFORMER,cpu,因果/基准切窗与原批分数,0.0,0,,3,344,,136
+PSM_PSM_ITRANSFORMER,cpu,纯度/重复observe+score,0.0,0,,3,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/振幅 无完整历史窗口数,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/振幅 整批均值vm,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/振幅 区间lo,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/振幅 区间hi,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,授权/振幅→跟随器 a,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,授权/G2评分授权 ã,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,授权/水平→振幅区间扩展,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/水平 dl²,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,见证/相依 窗口残差,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,授权/相依→保序流学习权重,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,评分/R,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,评分/逐通道分数,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cpu,评分/窗口分数,0.0,0,,344,344,,136
+PSM_PSM_ITRANSFORMER,cuda,标定/保序流定义域lo,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/保序流段宽w,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/CDF参照,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/通道筛选keep,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/精度矩阵P,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/相依阈值τ,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/振幅区间v_lo,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/振幅区间v_hi,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/水平范围lo_b,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/水平范围hi_b,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/sd0,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/z,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/训练尾部授权,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/验证窗口分数,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,标定/验证逐通道分数,0.0,0,,1,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/跟随器m,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/跟随器sd,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/跟随器prev,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/跟随器inn,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/动态振幅区间lo,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/动态振幅区间hi,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/历史缓冲hist,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/lead,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/offset,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/保序流θ,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/保序流β,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/Adam(θ),0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/Adam(β),0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/prev_auth,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/批计数t,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,状态/学习比例日志,0.0,0,,345,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,因果/基准切窗与原批分数,0.0,0,,3,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,纯度/重复observe+score,0.0,0,,3,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/振幅 无完整历史窗口数,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/振幅 整批均值vm,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/振幅 区间lo,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/振幅 区间hi,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,授权/振幅→跟随器 a,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,授权/G2评分授权 ã,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,授权/水平→振幅区间扩展,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/水平 dl²,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,见证/相依 窗口残差,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,授权/相依→保序流学习权重,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,评分/R,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,评分/逐通道分数,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_ITRANSFORMER,cuda,评分/窗口分数,0.0,0,,344,344,median CUDA with indices output,64
+PSM_PSM_MLP,cpu,标定/保序流定义域lo,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/保序流段宽w,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/CDF参照,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/通道筛选keep,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/精度矩阵P,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/相依阈值τ,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/振幅区间v_lo,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/振幅区间v_hi,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/水平范围lo_b,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/水平范围hi_b,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/sd0,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/z,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/训练尾部授权,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/验证窗口分数,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,标定/验证逐通道分数,0.0,0,,1,344,,50
+PSM_PSM_MLP,cpu,状态/跟随器m,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/跟随器sd,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/跟随器prev,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/跟随器inn,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/动态振幅区间lo,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/动态振幅区间hi,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/历史缓冲hist,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/lead,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/offset,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/保序流θ,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/保序流β,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/Adam(θ),0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/Adam(β),0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/prev_auth,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/批计数t,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,状态/学习比例日志,0.0,0,,345,344,,50
+PSM_PSM_MLP,cpu,因果/基准切窗与原批分数,0.0,0,,3,344,,50
+PSM_PSM_MLP,cpu,纯度/重复observe+score,0.0,0,,3,344,,50
+PSM_PSM_MLP,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/振幅 无完整历史窗口数,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/振幅 整批均值vm,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/振幅 区间lo,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/振幅 区间hi,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,授权/振幅→跟随器 a,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,授权/G2评分授权 ã,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,授权/水平→振幅区间扩展,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/水平 dl²,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,见证/相依 窗口残差,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,授权/相依→保序流学习权重,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,评分/R,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,评分/逐通道分数,0.0,0,,344,344,,50
+PSM_PSM_MLP,cpu,评分/窗口分数,0.0,0,,344,344,,50
+PSM_PSM_MLP,cuda,标定/保序流定义域lo,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/保序流段宽w,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/CDF参照,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/通道筛选keep,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/精度矩阵P,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/相依阈值τ,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/振幅区间v_lo,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/振幅区间v_hi,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/水平范围lo_b,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/水平范围hi_b,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/sd0,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/z,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/训练尾部授权,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/验证窗口分数,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,标定/验证逐通道分数,0.0,0,,1,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/跟随器m,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/跟随器sd,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/跟随器prev,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/跟随器inn,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/动态振幅区间lo,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/动态振幅区间hi,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/历史缓冲hist,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/lead,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/offset,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/保序流θ,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/保序流β,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/Adam(θ),0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/Adam(β),0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/prev_auth,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/批计数t,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,状态/学习比例日志,0.0,0,,345,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,因果/基准切窗与原批分数,0.0,0,,3,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,纯度/重复observe+score,0.0,0,,3,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/振幅 无完整历史窗口数,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/振幅 整批均值vm,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/振幅 区间lo,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/振幅 区间hi,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,授权/振幅→跟随器 a,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,授权/G2评分授权 ã,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,授权/水平→振幅区间扩展,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/水平 dl²,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,见证/相依 窗口残差,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,授权/相依→保序流学习权重,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,评分/R,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,评分/逐通道分数,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_MLP,cuda,评分/窗口分数,0.0,0,,344,344,median CUDA with indices output,38
+PSM_PSM_PATCHTST,cpu,标定/保序流定义域lo,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/保序流段宽w,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/CDF参照,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/通道筛选keep,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/精度矩阵P,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/相依阈值τ,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/振幅区间v_lo,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/振幅区间v_hi,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/水平范围lo_b,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/水平范围hi_b,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/sd0,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/z,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/训练尾部授权,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/验证窗口分数,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,标定/验证逐通道分数,0.0,0,,1,344,,916
+PSM_PSM_PATCHTST,cpu,状态/跟随器m,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/跟随器sd,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/跟随器prev,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/跟随器inn,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/动态振幅区间lo,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/动态振幅区间hi,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/历史缓冲hist,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/lead,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/offset,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/保序流θ,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/保序流β,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/Adam(θ),0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/Adam(β),0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/prev_auth,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/批计数t,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,状态/学习比例日志,0.0,0,,345,344,,916
+PSM_PSM_PATCHTST,cpu,因果/基准切窗与原批分数,0.0,0,,3,344,,916
+PSM_PSM_PATCHTST,cpu,纯度/重复observe+score,0.0,0,,3,344,,916
+PSM_PSM_PATCHTST,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/振幅 无完整历史窗口数,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/振幅 整批均值vm,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/振幅 区间lo,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/振幅 区间hi,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,授权/振幅→跟随器 a,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,授权/G2评分授权 ã,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,授权/水平→振幅区间扩展,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/水平 dl²,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,见证/相依 窗口残差,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,授权/相依→保序流学习权重,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,评分/R,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,评分/逐通道分数,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cpu,评分/窗口分数,0.0,0,,344,344,,916
+PSM_PSM_PATCHTST,cuda,标定/保序流定义域lo,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/保序流段宽w,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/CDF参照,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/通道筛选keep,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/精度矩阵P,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/相依阈值τ,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/振幅区间v_lo,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/振幅区间v_hi,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/水平范围lo_b,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/水平范围hi_b,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/sd0,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/z,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/训练尾部授权,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/验证窗口分数,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,标定/验证逐通道分数,0.0,0,,1,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/跟随器m,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/跟随器sd,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/跟随器prev,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/跟随器inn,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/动态振幅区间lo,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/动态振幅区间hi,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/历史缓冲hist,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/lead,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/offset,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/保序流θ,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/保序流β,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/Adam(θ),0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/Adam(β),0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/prev_auth,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/批计数t,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,状态/学习比例日志,0.0,0,,345,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,因果/基准切窗与原批分数,0.0,0,,3,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,纯度/重复observe+score,0.0,0,,3,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/振幅 无完整历史窗口数,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/振幅 整批均值vm,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/振幅 区间lo,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/振幅 区间hi,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,授权/振幅→跟随器 a,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,授权/G2评分授权 ã,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,授权/水平→振幅区间扩展,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/水平 dl²,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,见证/相依 窗口残差,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,授权/相依→保序流学习权重,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,评分/R,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,评分/逐通道分数,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_PATCHTST,cuda,评分/窗口分数,0.0,0,,344,344,median CUDA with indices output,77
+PSM_PSM_TIMESNET,cuda,标定/保序流定义域lo,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/保序流段宽w,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/CDF参照,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/通道筛选keep,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/精度矩阵P,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/相依阈值τ,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/振幅区间v_lo,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/振幅区间v_hi,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/水平范围lo_b,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/水平范围hi_b,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/sd0,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/z,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/训练尾部授权,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/验证窗口分数,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,标定/验证逐通道分数,0.0,0,,1,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/跟随器m,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/跟随器sd,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/跟随器prev,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/跟随器inn,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/动态振幅区间lo,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/动态振幅区间hi,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/历史缓冲hist,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/lead,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/offset,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/保序流θ,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/保序流β,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/Adam(θ),0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/Adam(β),0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/prev_auth,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/批计数t,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,状态/学习比例日志,0.0,0,,345,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,因果/基准切窗与原批分数,0.0,0,,3,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,纯度/重复observe+score,0.0,0,,3,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/振幅 无完整历史窗口数,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/振幅 整批均值vm,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/振幅 区间lo,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/振幅 区间hi,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,授权/振幅→跟随器 a,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,授权/G2评分授权 ã,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,授权/水平→振幅区间扩展,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/水平 dl²,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,见证/相依 窗口残差,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,授权/相依→保序流学习权重,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,评分/R,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,评分/逐通道分数,0.0,0,,344,344,median CUDA with indices output,394
+PSM_PSM_TIMESNET,cuda,评分/窗口分数,0.0,0,,344,344,median CUDA with indices output,394
+PUMP_PUMP_ITRANSFORMER,cpu,标定/保序流定义域lo,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/保序流段宽w,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/CDF参照,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/通道筛选keep,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/精度矩阵P,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/相依阈值τ,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/振幅区间v_lo,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/振幅区间v_hi,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/水平范围lo_b,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/水平范围hi_b,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/sd0,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/z,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/训练尾部授权,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/验证窗口分数,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,标定/验证逐通道分数,0.0,0,,1,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/跟随器m,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/跟随器sd,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/跟随器prev,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/跟随器inn,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/动态振幅区间lo,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/动态振幅区间hi,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/历史缓冲hist,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/lead,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/offset,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/保序流θ,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/保序流β,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/Adam(θ),0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/Adam(β),0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/prev_auth,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/批计数t,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,状态/学习比例日志,0.0,0,,562,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,因果/基准切窗与原批分数,0.0,0,,3,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,纯度/重复observe+score,0.0,0,,3,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/振幅 无完整历史窗口数,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/振幅 整批均值vm,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/振幅 区间lo,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/振幅 区间hi,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,授权/振幅→跟随器 a,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,授权/G2评分授权 ã,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,授权/水平→振幅区间扩展,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/水平 dl²,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,见证/相依 窗口残差,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,授权/相依→保序流学习权重,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,评分/R,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,评分/逐通道分数,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cpu,评分/窗口分数,0.0,0,,561,561,,323
+PUMP_PUMP_ITRANSFORMER,cuda,标定/保序流定义域lo,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/保序流段宽w,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/CDF参照,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/通道筛选keep,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/精度矩阵P,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/相依阈值τ,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/振幅区间v_lo,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/振幅区间v_hi,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/水平范围lo_b,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/水平范围hi_b,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/sd0,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/z,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/训练尾部授权,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/验证窗口分数,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,标定/验证逐通道分数,0.0,0,,1,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/跟随器m,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/跟随器sd,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/跟随器prev,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/跟随器inn,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/动态振幅区间lo,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/动态振幅区间hi,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/历史缓冲hist,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/lead,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/offset,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/保序流θ,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/保序流β,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/Adam(θ),0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/Adam(β),0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/prev_auth,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/批计数t,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,状态/学习比例日志,0.0,0,,562,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,因果/基准切窗与原批分数,0.0,0,,3,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,纯度/重复observe+score,0.0,0,,3,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/振幅 无完整历史窗口数,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/振幅 整批均值vm,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/振幅 区间lo,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/振幅 区间hi,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,授权/振幅→跟随器 a,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,授权/G2评分授权 ã,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,授权/水平→振幅区间扩展,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/水平 dl²,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,见证/相依 窗口残差,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,授权/相依→保序流学习权重,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,评分/R,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,评分/逐通道分数,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_ITRANSFORMER,cuda,评分/窗口分数,0.0,0,,561,561,median CUDA with indices output,74
+PUMP_PUMP_MLP,cpu,标定/保序流定义域lo,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/保序流段宽w,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/CDF参照,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/通道筛选keep,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/精度矩阵P,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/相依阈值τ,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/振幅区间v_lo,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/振幅区间v_hi,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/水平范围lo_b,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/水平范围hi_b,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/sd0,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/z,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/训练尾部授权,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/验证窗口分数,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,标定/验证逐通道分数,0.0,0,,1,561,,82
+PUMP_PUMP_MLP,cpu,状态/跟随器m,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/跟随器sd,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/跟随器prev,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/跟随器inn,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/动态振幅区间lo,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/动态振幅区间hi,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/历史缓冲hist,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/lead,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/offset,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/保序流θ,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/保序流β,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/Adam(θ),0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/Adam(β),0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/prev_auth,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/批计数t,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,状态/学习比例日志,0.0,0,,562,561,,82
+PUMP_PUMP_MLP,cpu,因果/基准切窗与原批分数,0.0,0,,3,561,,82
+PUMP_PUMP_MLP,cpu,纯度/重复observe+score,0.0,0,,3,561,,82
+PUMP_PUMP_MLP,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/振幅 无完整历史窗口数,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/振幅 整批均值vm,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/振幅 区间lo,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/振幅 区间hi,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,授权/振幅→跟随器 a,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,授权/G2评分授权 ã,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,授权/水平→振幅区间扩展,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/水平 dl²,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,见证/相依 窗口残差,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,授权/相依→保序流学习权重,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,评分/R,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,评分/逐通道分数,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cpu,评分/窗口分数,0.0,0,,561,561,,82
+PUMP_PUMP_MLP,cuda,标定/保序流定义域lo,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/保序流段宽w,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/CDF参照,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/通道筛选keep,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/精度矩阵P,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/相依阈值τ,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/振幅区间v_lo,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/振幅区间v_hi,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/水平范围lo_b,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/水平范围hi_b,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/sd0,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/z,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/训练尾部授权,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/验证窗口分数,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,标定/验证逐通道分数,0.0,0,,1,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/跟随器m,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/跟随器sd,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/跟随器prev,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/跟随器inn,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/动态振幅区间lo,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/动态振幅区间hi,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/历史缓冲hist,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/lead,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/offset,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/保序流θ,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/保序流β,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/Adam(θ),0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/Adam(β),0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/prev_auth,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/批计数t,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,状态/学习比例日志,0.0,0,,562,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,因果/基准切窗与原批分数,0.0,0,,3,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,纯度/重复observe+score,0.0,0,,3,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/振幅 无完整历史窗口数,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/振幅 整批均值vm,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/振幅 区间lo,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/振幅 区间hi,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,授权/振幅→跟随器 a,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,授权/G2评分授权 ã,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,授权/水平→振幅区间扩展,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/水平 dl²,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,见证/相依 窗口残差,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,授权/相依→保序流学习权重,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,评分/R,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,评分/逐通道分数,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_MLP,cuda,评分/窗口分数,0.0,0,,561,561,median CUDA with indices output,56
+PUMP_PUMP_PATCHTST,cpu,标定/保序流定义域lo,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/保序流段宽w,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/CDF参照,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/通道筛选keep,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/精度矩阵P,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/相依阈值τ,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/振幅区间v_lo,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/振幅区间v_hi,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/水平范围lo_b,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/水平范围hi_b,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/sd0,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/z,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/训练尾部授权,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/验证窗口分数,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,标定/验证逐通道分数,0.0,0,,1,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/跟随器m,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/跟随器sd,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/跟随器prev,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/跟随器inn,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/动态振幅区间lo,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/动态振幅区间hi,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/历史缓冲hist,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/lead,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/offset,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/保序流θ,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/保序流β,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/Adam(θ),0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/Adam(β),0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/prev_auth,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/批计数t,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,状态/学习比例日志,0.0,0,,562,561,,3931
+PUMP_PUMP_PATCHTST,cpu,因果/基准切窗与原批分数,0.0,0,,3,561,,3931
+PUMP_PUMP_PATCHTST,cpu,纯度/重复observe+score,0.0,0,,3,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/振幅 无完整历史窗口数,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/振幅 整批均值vm,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/振幅 区间lo,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/振幅 区间hi,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,授权/振幅→跟随器 a,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,授权/G2评分授权 ã,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,授权/水平→振幅区间扩展,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/水平 dl²,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,见证/相依 窗口残差,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,授权/相依→保序流学习权重,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,评分/R,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,评分/逐通道分数,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cpu,评分/窗口分数,0.0,0,,561,561,,3931
+PUMP_PUMP_PATCHTST,cuda,标定/保序流定义域lo,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/保序流段宽w,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/CDF参照,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/通道筛选keep,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/精度矩阵P,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/相依阈值τ,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/振幅区间v_lo,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/振幅区间v_hi,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/水平范围lo_b,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/水平范围hi_b,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/sd0,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/z,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/训练尾部授权,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/验证窗口分数,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,标定/验证逐通道分数,0.0,0,,1,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/跟随器m,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/跟随器sd,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/跟随器prev,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/跟随器inn,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/动态振幅区间lo,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/动态振幅区间hi,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/历史缓冲hist,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/lead,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/offset,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/保序流θ,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/保序流β,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/Adam(θ),0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/Adam(β),0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/prev_auth,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/批计数t,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,状态/学习比例日志,0.0,0,,562,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,因果/基准切窗与原批分数,0.0,0,,3,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,纯度/重复observe+score,0.0,0,,3,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/振幅 无完整历史窗口数,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/振幅 整批均值vm,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/振幅 区间lo,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/振幅 区间hi,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,授权/振幅→跟随器 a,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,授权/G2评分授权 ã,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,授权/水平→振幅区间扩展,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/水平 dl²,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,见证/相依 窗口残差,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,授权/相依→保序流学习权重,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,评分/R,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,评分/逐通道分数,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_PATCHTST,cuda,评分/窗口分数,0.0,0,,561,561,median CUDA with indices output,94
+PUMP_PUMP_TIMESNET,cuda,标定/保序流定义域lo,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/保序流段宽w,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/CDF参照,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/通道筛选keep,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/精度矩阵P,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/相依阈值τ,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/振幅区间v_lo,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/振幅区间v_hi,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/水平范围lo_b,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/水平范围hi_b,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/sd0,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/z,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/训练尾部授权,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/验证窗口分数,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,标定/验证逐通道分数,0.0,0,,1,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/跟随器m,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/跟随器sd,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/跟随器prev,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/跟随器inn,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/动态振幅区间lo,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/动态振幅区间hi,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/历史缓冲hist,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/lead,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/offset,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/保序流θ,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/保序流β,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/Adam(θ),0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/Adam(β),0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/prev_auth,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/批计数t,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,状态/学习比例日志,0.0,0,,562,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,因果/基准切窗与原批分数,0.0,0,,3,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,纯度/重复observe+score,0.0,0,,3,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/振幅 无完整历史窗口数,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/振幅 整批均值vm,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/振幅 区间lo,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/振幅 区间hi,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,授权/振幅→跟随器 a,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,授权/G2评分授权 ã,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,授权/水平→振幅区间扩展,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/水平 dl²,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,见证/相依 窗口残差,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,授权/相依→保序流学习权重,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,评分/R,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,评分/逐通道分数,0.0,0,,561,561,median CUDA with indices output,635
+PUMP_PUMP_TIMESNET,cuda,评分/窗口分数,0.0,0,,561,561,median CUDA with indices output,635
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/保序流定义域lo,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/保序流段宽w,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/CDF参照,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/通道筛选keep,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/精度矩阵P,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/相依阈值τ,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/振幅区间v_lo,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/振幅区间v_hi,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/水平范围lo_b,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/水平范围hi_b,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/sd0,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/z,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/训练尾部授权,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/验证窗口分数,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,标定/验证逐通道分数,0.0,0,,1,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/跟随器m,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/跟随器sd,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/跟随器prev,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/跟随器inn,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/动态振幅区间lo,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/动态振幅区间hi,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/历史缓冲hist,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/lead,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/offset,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/保序流θ,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/保序流β,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/Adam(θ),0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/Adam(β),0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/prev_auth,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/批计数t,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,状态/学习比例日志,0.0,0,,113,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,因果/基准切窗与原批分数,0.0,0,,3,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,纯度/重复observe+score,0.0,0,,3,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/振幅 无完整历史窗口数,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/振幅 整批均值vm,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/振幅 区间lo,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/振幅 区间hi,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,授权/振幅→跟随器 a,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,授权/G2评分授权 ã,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,授权/水平→振幅区间扩展,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/水平 dl²,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,见证/相依 窗口残差,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,授权/相依→保序流学习权重,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,评分/R,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,评分/逐通道分数,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cpu,评分/窗口分数,0.0,0,,112,112,,75
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/保序流定义域lo,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/保序流段宽w,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/CDF参照,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/通道筛选keep,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/精度矩阵P,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/相依阈值τ,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/振幅区间v_lo,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/振幅区间v_hi,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/水平范围lo_b,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/水平范围hi_b,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/sd0,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/z,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/训练尾部授权,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/验证窗口分数,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,标定/验证逐通道分数,0.0,0,,1,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/跟随器m,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/跟随器sd,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/跟随器prev,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/跟随器inn,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/动态振幅区间lo,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/动态振幅区间hi,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/历史缓冲hist,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/lead,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/offset,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/保序流θ,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/保序流β,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/Adam(θ),0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/Adam(β),0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/prev_auth,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/批计数t,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,状态/学习比例日志,0.0,0,,113,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,因果/基准切窗与原批分数,0.0,0,,3,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,纯度/重复observe+score,0.0,0,,3,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/振幅 无完整历史窗口数,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/振幅 整批均值vm,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/振幅 区间lo,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/振幅 区间hi,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,授权/振幅→跟随器 a,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,授权/G2评分授权 ã,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,授权/水平→振幅区间扩展,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/水平 dl²,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,见证/相依 窗口残差,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,授权/相依→保序流学习权重,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,评分/R,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,评分/逐通道分数,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_ITRANSFORMER,cuda,评分/窗口分数,0.0,0,,112,112,median CUDA with indices output,19
+SMD_machine-1-1_MLP,cpu,标定/保序流定义域lo,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/保序流段宽w,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/CDF参照,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/通道筛选keep,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/精度矩阵P,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/相依阈值τ,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/振幅区间v_lo,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/振幅区间v_hi,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/水平范围lo_b,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/水平范围hi_b,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/sd0,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/z,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/训练尾部授权,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/验证窗口分数,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,标定/验证逐通道分数,0.0,0,,1,112,,21
+SMD_machine-1-1_MLP,cpu,状态/跟随器m,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/跟随器sd,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/跟随器prev,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/跟随器inn,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/动态振幅区间lo,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/动态振幅区间hi,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/历史缓冲hist,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/lead,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/offset,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/保序流θ,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/保序流β,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/Adam(θ),0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/Adam(β),0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/prev_auth,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/批计数t,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,状态/学习比例日志,0.0,0,,113,112,,21
+SMD_machine-1-1_MLP,cpu,因果/基准切窗与原批分数,0.0,0,,3,112,,21
+SMD_machine-1-1_MLP,cpu,纯度/重复observe+score,0.0,0,,3,112,,21
+SMD_machine-1-1_MLP,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/振幅 无完整历史窗口数,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/振幅 整批均值vm,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/振幅 区间lo,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/振幅 区间hi,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,授权/振幅→跟随器 a,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,授权/G2评分授权 ã,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,授权/水平→振幅区间扩展,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/水平 dl²,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,见证/相依 窗口残差,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,授权/相依→保序流学习权重,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,评分/R,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,评分/逐通道分数,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cpu,评分/窗口分数,0.0,0,,112,112,,21
+SMD_machine-1-1_MLP,cuda,标定/保序流定义域lo,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/保序流段宽w,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/CDF参照,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/通道筛选keep,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/精度矩阵P,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/相依阈值τ,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/振幅区间v_lo,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/振幅区间v_hi,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/水平范围lo_b,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/水平范围hi_b,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/sd0,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/z,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/训练尾部授权,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/验证窗口分数,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,标定/验证逐通道分数,0.0,0,,1,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/跟随器m,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/跟随器sd,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/跟随器prev,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/跟随器inn,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/动态振幅区间lo,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/动态振幅区间hi,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/历史缓冲hist,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/lead,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/offset,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/保序流θ,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/保序流β,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/Adam(θ),0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/Adam(β),0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/prev_auth,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/批计数t,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,状态/学习比例日志,0.0,0,,113,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,因果/基准切窗与原批分数,0.0,0,,3,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,纯度/重复observe+score,0.0,0,,3,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/振幅 无完整历史窗口数,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/振幅 整批均值vm,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/振幅 区间lo,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/振幅 区间hi,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,授权/振幅→跟随器 a,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,授权/G2评分授权 ã,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,授权/水平→振幅区间扩展,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/水平 dl²,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,见证/相依 窗口残差,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,授权/相依→保序流学习权重,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,评分/R,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,评分/逐通道分数,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_MLP,cuda,评分/窗口分数,0.0,0,,112,112,median CUDA with indices output,9
+SMD_machine-1-1_PATCHTST,cpu,标定/保序流定义域lo,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/保序流段宽w,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/CDF参照,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/通道筛选keep,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/精度矩阵P,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/相依阈值τ,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/振幅区间v_lo,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/振幅区间v_hi,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/水平范围lo_b,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/水平范围hi_b,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/sd0,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/z,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/训练尾部授权,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/验证窗口分数,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,标定/验证逐通道分数,0.0,0,,1,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/跟随器m,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/跟随器sd,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/跟随器prev,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/跟随器inn,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/动态振幅区间lo,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/动态振幅区间hi,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/历史缓冲hist,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/lead,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/offset,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/保序流θ,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/保序流β,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/Adam(θ),0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/Adam(β),0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/prev_auth,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/批计数t,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,状态/学习比例日志,0.0,0,,113,112,,547
+SMD_machine-1-1_PATCHTST,cpu,因果/基准切窗与原批分数,0.0,0,,3,112,,547
+SMD_machine-1-1_PATCHTST,cpu,纯度/重复observe+score,0.0,0,,3,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/振幅 无完整历史窗口数,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/振幅 整批均值vm,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/振幅 区间lo,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/振幅 区间hi,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,授权/振幅→跟随器 a,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,授权/G2评分授权 ã,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,授权/水平→振幅区间扩展,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/水平 dl²,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,见证/相依 窗口残差,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,授权/相依→保序流学习权重,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,评分/R,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,评分/逐通道分数,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cpu,评分/窗口分数,0.0,0,,112,112,,547
+SMD_machine-1-1_PATCHTST,cuda,标定/保序流定义域lo,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/保序流段宽w,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/CDF参照,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/通道筛选keep,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/精度矩阵P,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/相依阈值τ,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/振幅区间v_lo,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/振幅区间v_hi,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/水平范围lo_b,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/水平范围hi_b,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/sd0,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/z,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/训练尾部授权,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/验证窗口分数,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,标定/验证逐通道分数,0.0,0,,1,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/跟随器m,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/跟随器sd,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/跟随器prev,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/跟随器inn,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/动态振幅区间lo,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/动态振幅区间hi,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/历史缓冲hist,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/lead,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/offset,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/保序流θ,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/保序流β,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/Adam(θ),0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/Adam(β),0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/prev_auth,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/批计数t,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,状态/学习比例日志,0.0,0,,113,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,因果/基准切窗与原批分数,0.0,0,,3,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,纯度/重复observe+score,0.0,0,,3,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/振幅 无完整历史窗口数,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/振幅 整批均值vm,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/振幅 区间lo,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/振幅 区间hi,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,授权/振幅→跟随器 a,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,授权/G2评分授权 ã,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,授权/水平→振幅区间扩展,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/水平 dl²,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,见证/相依 窗口残差,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,授权/相依→保序流学习权重,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,评分/R,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,评分/逐通道分数,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_PATCHTST,cuda,评分/窗口分数,0.0,0,,112,112,median CUDA with indices output,20
+SMD_machine-1-1_TIMESNET,cuda,标定/保序流定义域lo,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/保序流段宽w,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/CDF参照,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/通道筛选keep,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/精度矩阵P,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/相依阈值τ,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/振幅区间v_lo,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/振幅区间v_hi,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/水平范围lo_b,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/水平范围hi_b,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/sd0,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/z,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/训练尾部授权,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/验证窗口分数,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,标定/验证逐通道分数,0.0,0,,1,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/跟随器m,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/跟随器sd,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/跟随器prev,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/跟随器inn,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/动态振幅区间lo,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/动态振幅区间hi,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/历史缓冲hist,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/lead,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/offset,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/保序流θ,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/保序流β,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/Adam(θ),0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/Adam(β),0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/prev_auth,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/批计数t,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,状态/学习比例日志,0.0,0,,113,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,因果/基准切窗与原批分数,0.0,0,,3,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,纯度/重复observe+score,0.0,0,,3,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/振幅 无完整历史窗口数,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/振幅 整批均值vm,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/振幅 区间lo,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/振幅 区间hi,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,授权/振幅→跟随器 a,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,授权/G2评分授权 ã,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,授权/水平→振幅区间扩展,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/水平 dl²,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,见证/相依 窗口残差,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,授权/相依→保序流学习权重,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,评分/R,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,评分/逐通道分数,0.0,0,,112,112,median CUDA with indices output,201
+SMD_machine-1-1_TIMESNET,cuda,评分/窗口分数,0.0,0,,112,112,median CUDA with indices output,201
+SWaT_SWaT_ITRANSFORMER,cpu,标定/保序流定义域lo,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/保序流段宽w,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/CDF参照,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/通道筛选keep,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/精度矩阵P,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/相依阈值τ,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/振幅区间v_lo,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/振幅区间v_hi,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/水平范围lo_b,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/水平范围hi_b,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/sd0,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/z,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/训练尾部授权,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/验证窗口分数,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,标定/验证逐通道分数,0.0,0,,1,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/跟随器m,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/跟随器sd,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/跟随器prev,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/跟随器inn,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/动态振幅区间lo,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/动态振幅区间hi,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/历史缓冲hist,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/lead,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/offset,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/保序流θ,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/保序流β,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/Adam(θ),0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/Adam(β),0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/prev_auth,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/批计数t,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,状态/学习比例日志,0.0,0,,353,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,因果/基准切窗与原批分数,0.0,0,,3,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,纯度/重复observe+score,0.0,0,,3,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/振幅 无完整历史窗口数,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/振幅 整批均值vm,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/振幅 区间lo,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/振幅 区间hi,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,授权/振幅→跟随器 a,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,授权/G2评分授权 ã,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,授权/水平→振幅区间扩展,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/水平 dl²,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,见证/相依 窗口残差,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,授权/相依→保序流学习权重,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,评分/R,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,评分/逐通道分数,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cpu,评分/窗口分数,0.0,0,,352,352,,300
+SWaT_SWaT_ITRANSFORMER,cuda,标定/保序流定义域lo,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/保序流段宽w,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/CDF参照,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/通道筛选keep,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/精度矩阵P,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/相依阈值τ,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/振幅区间v_lo,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/振幅区间v_hi,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/水平范围lo_b,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/水平范围hi_b,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/sd0,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/z,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/训练尾部授权,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/验证窗口分数,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,标定/验证逐通道分数,0.0,0,,1,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/跟随器m,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/跟随器sd,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/跟随器prev,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/跟随器inn,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/动态振幅区间lo,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/动态振幅区间hi,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/历史缓冲hist,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/lead,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/offset,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/保序流θ,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/保序流β,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/Adam(θ),0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/Adam(β),0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/prev_auth,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/批计数t,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,状态/学习比例日志,0.0,0,,353,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,因果/基准切窗与原批分数,0.0,0,,3,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,纯度/重复observe+score,0.0,0,,3,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/振幅 无完整历史窗口数,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/振幅 整批均值vm,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/振幅 区间lo,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/振幅 区间hi,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,授权/振幅→跟随器 a,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,授权/G2评分授权 ã,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,授权/水平→振幅区间扩展,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/水平 dl²,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,见证/相依 窗口残差,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,授权/相依→保序流学习权重,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,评分/R,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,评分/逐通道分数,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_ITRANSFORMER,cuda,评分/窗口分数,0.0,0,,352,352,median CUDA with indices output,73
+SWaT_SWaT_MLP,cpu,标定/保序流定义域lo,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/保序流段宽w,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/CDF参照,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/通道筛选keep,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/精度矩阵P,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/相依阈值τ,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/振幅区间v_lo,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/振幅区间v_hi,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/水平范围lo_b,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/水平范围hi_b,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/sd0,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/z,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/训练尾部授权,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/验证窗口分数,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,标定/验证逐通道分数,0.0,0,,1,352,,106
+SWaT_SWaT_MLP,cpu,状态/跟随器m,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/跟随器sd,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/跟随器prev,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/跟随器inn,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/动态振幅区间lo,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/动态振幅区间hi,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/历史缓冲hist,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/lead,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/offset,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/保序流θ,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/保序流β,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/Adam(θ),0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/Adam(β),0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/prev_auth,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/批计数t,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,状态/学习比例日志,0.0,0,,353,352,,106
+SWaT_SWaT_MLP,cpu,因果/基准切窗与原批分数,0.0,0,,3,352,,106
+SWaT_SWaT_MLP,cpu,纯度/重复observe+score,0.0,0,,3,352,,106
+SWaT_SWaT_MLP,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/振幅 无完整历史窗口数,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/振幅 整批均值vm,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/振幅 区间lo,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/振幅 区间hi,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,授权/振幅→跟随器 a,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,授权/G2评分授权 ã,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,授权/水平→振幅区间扩展,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/水平 dl²,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,见证/相依 窗口残差,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,授权/相依→保序流学习权重,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,评分/R,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,评分/逐通道分数,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cpu,评分/窗口分数,0.0,0,,352,352,,106
+SWaT_SWaT_MLP,cuda,标定/保序流定义域lo,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/保序流段宽w,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/CDF参照,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/通道筛选keep,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/精度矩阵P,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/相依阈值τ,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/振幅区间v_lo,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/振幅区间v_hi,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/水平范围lo_b,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/水平范围hi_b,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/sd0,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/z,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/训练尾部授权,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/验证窗口分数,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,标定/验证逐通道分数,0.0,0,,1,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/跟随器m,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/跟随器sd,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/跟随器prev,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/跟随器inn,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/动态振幅区间lo,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/动态振幅区间hi,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/历史缓冲hist,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/lead,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/offset,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/保序流θ,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/保序流β,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/Adam(θ),0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/Adam(β),0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/prev_auth,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/批计数t,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,状态/学习比例日志,0.0,0,,353,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,因果/基准切窗与原批分数,0.0,0,,3,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,纯度/重复observe+score,0.0,0,,3,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/振幅 无完整历史窗口数,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/振幅 整批均值vm,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/振幅 区间lo,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/振幅 区间hi,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,授权/振幅→跟随器 a,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,授权/G2评分授权 ã,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,授权/水平→振幅区间扩展,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/水平 dl²,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,见证/相依 窗口残差,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,授权/相依→保序流学习权重,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,评分/R,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,评分/逐通道分数,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_MLP,cuda,评分/窗口分数,0.0,0,,352,352,median CUDA with indices output,56
+SWaT_SWaT_PATCHTST,cpu,标定/保序流定义域lo,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/保序流段宽w,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/CDF参照,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/通道筛选keep,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/精度矩阵P,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/相依阈值τ,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/振幅区间v_lo,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/振幅区间v_hi,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/水平范围lo_b,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/水平范围hi_b,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/sd0,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/z,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/训练尾部授权,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/验证窗口分数,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,标定/验证逐通道分数,0.0,0,,1,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/跟随器m,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/跟随器sd,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/跟随器prev,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/跟随器inn,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/动态振幅区间lo,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/动态振幅区间hi,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/历史缓冲hist,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/lead,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/offset,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/保序流θ,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/保序流β,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/Adam(θ),0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/Adam(β),0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/prev_auth,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/批计数t,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,状态/学习比例日志,0.0,0,,353,352,,2498
+SWaT_SWaT_PATCHTST,cpu,因果/基准切窗与原批分数,0.0,0,,3,352,,2498
+SWaT_SWaT_PATCHTST,cpu,纯度/重复observe+score,0.0,0,,3,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/振幅 无完整历史窗口数,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/振幅 整批均值vm,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/振幅 区间lo,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/振幅 区间hi,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,授权/振幅→跟随器 a,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,授权/G2评分授权 ã,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,授权/水平→振幅区间扩展,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/水平 dl²,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,见证/相依 窗口残差,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,授权/相依→保序流学习权重,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,评分/R,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,评分/逐通道分数,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cpu,评分/窗口分数,0.0,0,,352,352,,2498
+SWaT_SWaT_PATCHTST,cuda,标定/保序流定义域lo,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/保序流段宽w,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/CDF参照,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/通道筛选keep,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/精度矩阵P,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/相依阈值τ,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/振幅区间v_lo,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/振幅区间v_hi,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/水平范围lo_b,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/水平范围hi_b,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/sd0,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/z,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/训练尾部授权,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/验证窗口分数,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,标定/验证逐通道分数,0.0,0,,1,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/跟随器m,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/跟随器sd,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/跟随器prev,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/跟随器inn,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/动态振幅区间lo,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/动态振幅区间hi,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/历史缓冲hist,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/lead,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/offset,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/保序流θ,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/保序流β,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/Adam(θ),0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/Adam(β),0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/prev_auth,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/批计数t,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,状态/学习比例日志,0.0,0,,353,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,因果/基准切窗与原批分数,0.0,0,,3,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,纯度/重复observe+score,0.0,0,,3,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/振幅 无完整历史窗口数,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/振幅 整批均值vm,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/振幅 区间lo,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/振幅 区间hi,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,授权/振幅→跟随器 a,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,授权/G2评分授权 ã,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,授权/水平→振幅区间扩展,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/水平 dl²,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,见证/相依 窗口残差,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,授权/相依→保序流学习权重,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,评分/R,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,评分/逐通道分数,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_PATCHTST,cuda,评分/窗口分数,0.0,0,,352,352,median CUDA with indices output,119
+SWaT_SWaT_TIMESNET,cuda,标定/保序流定义域lo,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/保序流段宽w,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/CDF参照,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/通道筛选keep,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/精度矩阵P,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/相依阈值τ,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/振幅区间v_lo,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/振幅区间v_hi,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/水平范围lo_b,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/水平范围hi_b,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/sd0,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/z,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/训练尾部授权,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/验证窗口分数,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,标定/验证逐通道分数,0.0,0,,1,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/跟随器m,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/跟随器sd,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/跟随器prev,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/跟随器inn,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/动态振幅区间lo,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/动态振幅区间hi,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/历史缓冲hist,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/lead,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/offset,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/保序流θ,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/保序流β,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/Adam(θ),0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/Adam(β),0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/prev_auth,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/批计数t,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,状态/学习比例日志,0.0,0,,353,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,因果/基准切窗与原批分数,0.0,0,,3,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,纯度/重复observe+score,0.0,0,,3,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/振幅 逐窗口对数振幅,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/振幅 无完整历史窗口数,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/振幅 整批均值vm,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/振幅 区间lo,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/振幅 区间hi,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,授权/振幅→跟随器 a,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,授权/G2评分授权 ã,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,授权/水平→振幅区间扩展,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/水平 dl²,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,见证/相依 窗口残差,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,授权/相依→保序流学习权重,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,评分/R,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,评分/逐通道分数,0.0,0,,352,352,median CUDA with indices output,408
+SWaT_SWaT_TIMESNET,cuda,评分/窗口分数,0.0,0,,352,352,median CUDA with indices output,408
