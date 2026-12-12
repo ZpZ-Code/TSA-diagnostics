@@ -1,0 +1,13 @@
+TimesNet 213 个任务的分配（北京 12-12 14:40 定稿）
+- A3：121 个 = a3_tn.tsv 中未标 MOVED_TO_LOCAL 的 85 个 + 挪回的 36 个（back_to_a3.txt；A3 首轮运行器按顺序执行，首轮结束后 a3_tn2.tsv 兜底再扫一遍）
+- 本机：92 个（local_tn_final.txt；本机队列 chtn_local.txt 中挪回 A3 的行已加 #MOVED_A3 注释，原文件 chtn_local_before_move.txt）
+- 拉回 A3 结果时只取 A3 名单中的任务；检查点不拉回。
+- 北京 12-12 18:45 再平衡：本机 SMAP 实测中位 16 分钟（快于预估），A3 剩 37 个；把 A3 尚未开始的最后 20 个（to_local2.txt）标 MOVED_TO_LOCAL，交本机批 chtn_local2.txt。
+  最终：A3 101 个，本机 112 个（local_tn_final.txt 92 + to_local2.txt 20）。
+
+== 12-12 19:45（北京）第三次调整：本机三张卡被他人（fzy 训练任务）占满 ==
+本机 E-7 s2、E-8 s2 于 18:46/18:48 因他人占显存 OOM；本机余下 23 个（to_a3_3.txt）全部转 A3：
+本机队列对应行加前缀 "#MOVED_A3B "（备份 chtn_local_before_move2.txt / chtn_local2_before_move2.txt）；
+A3 清掉这 23 个的 MOVED_TO_LOCAL 标记，用 a3_sem.sh 补位跑 a3_tn3.tsv（卡上同时 ≤ 8 个）；
+原 a3_tn2 补漏等待进程（PID 116012）已停，避免与 tn3 重复写同一目录。
+最终：本机 89 个，A3 124 个（101 + 23）。拉回时按 local_tn_final 之外 + to_a3_3 取 A3 结果。

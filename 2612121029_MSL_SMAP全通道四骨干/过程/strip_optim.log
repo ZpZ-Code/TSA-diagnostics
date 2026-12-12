@@ -1,0 +1,1115 @@
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS3/PATCHTST/seed0/CATS3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS3/ITRANSFORMER/seed0/CATS3/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS3/MLP/seed0/CATS3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS4/ITRANSFORMER/seed0/CATS4/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS4/MLP/seed0/CATS4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS4/CATCH/seed0/CATS4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS4/PATCHTST/seed0/CATS4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS3/CATCH/seed0/CATS3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS5/ITRANSFORMER/seed0/CATS5/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS5/MLP/seed0/CATS5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS5/PATCHTST/seed0/CATS5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS5/CATCH/seed0/CATS5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/CATCH/seed0/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/CATCH/seed1/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/CATCH/seed2/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/ITRANSFORMER/seed0/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/ITRANSFORMER/seed1/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/ITRANSFORMER/seed2/ClevelandCorral_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/MLP/seed0/ClevelandCorral_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/MLP/seed1/ClevelandCorral_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/MLP/seed2/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/PATCHTST/seed0/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/PATCHTST/seed1/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/PATCHTST/seed2/ClevelandCorral_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS3/TIMESNET/seed0/CATS3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS5/TIMESNET/seed0/CATS5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/CATS4/TIMESNET/seed0/CATS4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DAPH1/ITRANSFORMER/seed0/DAPH1/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DAPH1/MLP/seed0/DAPH1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DAPH1/PATCHTST/seed0/DAPH1/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/TIMESNET/seed0/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A10/ITRANSFORMER/seed0/DD11A10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A10/MLP/seed0/DD11A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A10/PATCHTST/seed0/DD11A10/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DAPH1/TIMESNET/seed0/DAPH1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A3/ITRANSFORMER/seed0/DD11A3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A3/MLP/seed0/DD11A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A3/PATCHTST/seed0/DD11A3/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/TIMESNET/seed2/ClevelandCorral_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A10/ITRANSFORMER/seed0/DD21A10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A10/MLP/seed0/DD21A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A10/PATCHTST/seed0/DD21A10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A10/TIMESNET/seed0/DD11A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A3/ITRANSFORMER/seed0/DD21A3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A3/MLP/seed0/DD21A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A3/PATCHTST/seed0/DD21A3/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/ClevelandCorral_v33/TIMESNET/seed1/ClevelandCorral_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD11A3/TIMESNET/seed0/DD11A3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A10/MLP/seed0/DD32A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A10/ITRANSFORMER/seed0/DD32A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A10/PATCHTST/seed0/DD32A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A3/ITRANSFORMER/seed0/DD32A3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A3/MLP/seed0/DD32A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A3/PATCHTST/seed0/DD32A3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A10/TIMESNET/seed0/DD32A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A10/ITRANSFORMER/seed0/DD37A10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A10/MLP/seed0/DD37A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A10/PATCHTST/seed0/DD37A10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A10/TIMESNET/seed0/DD21A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A3/ITRANSFORMER/seed0/DD37A3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A3/MLP/seed0/DD37A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A3/PATCHTST/seed0/DD37A3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD21A3/TIMESNET/seed0/DD21A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA1/ITRANSFORMER/seed0/EXA1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD32A3/TIMESNET/seed0/DD32A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA1/PATCHTST/seed0/EXA1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA1/MLP/seed0/EXA1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA14/ITRANSFORMER/seed0/EXA14/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA14/MLP/seed0/EXA14/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA14/PATCHTST/seed0/EXA14/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A10/TIMESNET/seed0/DD37A10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA2/ITRANSFORMER/seed0/EXA2/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA2/MLP/seed0/EXA2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA2/PATCHTST/seed0/EXA2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/DD37A3/TIMESNET/seed0/DD37A3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA20/ITRANSFORMER/seed0/EXA20/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA20/MLP/seed0/EXA20/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA20/PATCHTST/seed0/EXA20/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA2/TIMESNET/seed0/EXA2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA21/ITRANSFORMER/seed0/EXA21/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA21/MLP/seed0/EXA21/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA21/PATCHTST/seed0/EXA21/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA20/TIMESNET/seed0/EXA20/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA3/ITRANSFORMER/seed0/EXA3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA3/MLP/seed0/EXA3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA3/PATCHTST/seed0/EXA3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA1/TIMESNET/seed0/EXA1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA4/ITRANSFORMER/seed0/EXA4/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA4/MLP/seed0/EXA4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA4/PATCHTST/seed0/EXA4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA14/TIMESNET/seed0/EXA14/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA5/ITRANSFORMER/seed0/EXA5/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA5/MLP/seed0/EXA5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA5/PATCHTST/seed0/EXA5/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA21/TIMESNET/seed0/EXA21/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA6/ITRANSFORMER/seed0/EXA6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA6/MLP/seed0/EXA6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA6/PATCHTST/seed0/EXA6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA3/TIMESNET/seed0/EXA3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA8/ITRANSFORMER/seed0/EXA8/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA8/MLP/seed0/EXA8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA8/PATCHTST/seed0/EXA8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA4/TIMESNET/seed0/EXA4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA5/TIMESNET/seed0/EXA5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/CATCH/seed0/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/CATCH/seed1/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/ITRANSFORMER/seed0/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/ITRANSFORMER/seed1/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/CATCH/seed2/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/ITRANSFORMER/seed2/GECCO/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/MLP/seed0/GECCO/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/MLP/seed1/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/PATCHTST/seed0/GECCO/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/MLP/seed2/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/PATCHTST/seed1/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/PATCHTST/seed2/GECCO/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA6/TIMESNET/seed0/EXA6/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/EXA8/TIMESNET/seed0/EXA8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GEN1/ITRANSFORMER/seed0/GEN1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GEN1/MLP/seed0/GEN1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GEN1/PATCHTST/seed0/GEN1/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/TIMESNET/seed1/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL1/ITRANSFORMER/seed0/GHL1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL1/MLP/seed0/GHL1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL1/PATCHTST/seed0/GHL1/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/TIMESNET/seed0/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL10/ITRANSFORMER/seed0/GHL10/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL10/MLP/seed0/GHL10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL10/PATCHTST/seed0/GHL10/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GECCO/TIMESNET/seed2/GECCO/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL2/ITRANSFORMER/seed0/GHL2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GEN1/TIMESNET/seed0/GEN1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL2/PATCHTST/seed0/GHL2/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL2/MLP/seed0/GHL2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL3/ITRANSFORMER/seed0/GHL3/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL3/MLP/seed0/GHL3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL3/PATCHTST/seed0/GHL3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL1/TIMESNET/seed0/GHL1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL4/ITRANSFORMER/seed0/GHL4/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL4/MLP/seed0/GHL4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL4/PATCHTST/seed0/GHL4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL10/TIMESNET/seed0/GHL10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL5/ITRANSFORMER/seed0/GHL5/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL5/MLP/seed0/GHL5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL5/PATCHTST/seed0/GHL5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL3/TIMESNET/seed0/GHL3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL6/ITRANSFORMER/seed0/GHL6/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL6/MLP/seed0/GHL6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL6/PATCHTST/seed0/GHL6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL4/TIMESNET/seed0/GHL4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL7/ITRANSFORMER/seed0/GHL7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL2/TIMESNET/seed0/GHL2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL7/PATCHTST/seed0/GHL7/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL7/MLP/seed0/GHL7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL8/ITRANSFORMER/seed0/GHL8/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL8/MLP/seed0/GHL8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL8/PATCHTST/seed0/GHL8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL5/TIMESNET/seed0/GHL5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL9/ITRANSFORMER/seed0/GHL9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL6/TIMESNET/seed0/GHL6/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL9/MLP/seed0/GHL9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL9/PATCHTST/seed0/GHL9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/CATCH/seed0/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/CATCH/seed1/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/CATCH/seed2/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/ITRANSFORMER/seed0/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/ITRANSFORMER/seed1/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/ITRANSFORMER/seed2/Gugla_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/MLP/seed0/Gugla_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/MLP/seed1/Gugla_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/MLP/seed2/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/PATCHTST/seed0/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/PATCHTST/seed1/Gugla_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/PATCHTST/seed2/Gugla_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL7/TIMESNET/seed0/GHL7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL8/TIMESNET/seed0/GHL8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/GHL9/TIMESNET/seed0/GHL9/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC1/MLP/seed0/LAC1/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/TIMESNET/seed0/Gugla_v33/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC2/MLP/seed0/LAC2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC1/TIMESNET/seed0/LAC1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC6/MLP/seed0/LAC6/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/TIMESNET/seed1/Gugla_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAS19/MLP/seed0/LAS19/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC2/TIMESNET/seed0/LAC2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/CATCH/seed0/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/CATCH/seed1/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/CATCH/seed2/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/ITRANSFORMER/seed0/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/ITRANSFORMER/seed1/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/ITRANSFORMER/seed2/LSM-PS-MH_v33/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/MLP/seed0/LSM-PS-MH_v33/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/MLP/seed1/LSM-PS-MH_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAC6/TIMESNET/seed0/LAC6/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/MLP/seed2/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/PATCHTST/seed0/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/PATCHTST/seed1/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/PATCHTST/seed2/LSM-PS-MH_v33/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LAS19/TIMESNET/seed0/LAS19/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/TIMESNET/seed0/LSM-PS-MH_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/CATCH/seed0/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/CATCH/seed1/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/CATCH/seed2/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/ITRANSFORMER/seed0/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/ITRANSFORMER/seed1/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/ITRANSFORMER/seed2/LSM-TN15_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/MLP/seed0/LSM-TN15_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/MLP/seed1/LSM-TN15_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/MLP/seed2/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/PATCHTST/seed0/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/PATCHTST/seed1/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/PATCHTST/seed2/LSM-TN15_v33/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/Gugla_v33/TIMESNET/seed2/Gugla_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/TIMESNET/seed1/LSM-PS-MH_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/TIMESNET/seed0/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/CATCH/seed0/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/CATCH/seed1/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/CATCH/seed2/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/ITRANSFORMER/seed0/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/ITRANSFORMER/seed1/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/ITRANSFORMER/seed2/LSM-TT60_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/MLP/seed0/LSM-TT60_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/MLP/seed1/LSM-TT60_v33/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/MLP/seed2/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/PATCHTST/seed0/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/PATCHTST/seed1/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/PATCHTST/seed2/LSM-TT60_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-PS-MH_v33/TIMESNET/seed2/LSM-PS-MH_v33/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/TIMESNET/seed1/LSM-TN15_v33/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/TIMESNET/seed0/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB4/ITRANSFORMER/seed0/LTDB4/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB4/MLP/seed0/LTDB4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB4/PATCHTST/seed0/LTDB4/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/TIMESNET/seed1/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB5/ITRANSFORMER/seed0/LTDB5/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB5/MLP/seed0/LTDB5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB5/PATCHTST/seed0/LTDB5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TN15_v33/TIMESNET/seed2/LSM-TN15_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB1/ITRANSFORMER/seed0/MITDB1/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB1/MLP/seed0/MITDB1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB1/PATCHTST/seed0/MITDB1/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LSM-TT60_v33/TIMESNET/seed2/LSM-TT60_v33/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB2/ITRANSFORMER/seed0/MITDB2/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB2/MLP/seed0/MITDB2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB2/PATCHTST/seed0/MITDB2/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB5/TIMESNET/seed0/LTDB5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB3/ITRANSFORMER/seed0/MITDB3/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB3/MLP/seed0/MITDB3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB3/PATCHTST/seed0/MITDB3/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/LTDB4/TIMESNET/seed0/LTDB4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB4/ITRANSFORMER/seed0/MITDB4/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB4/MLP/seed0/MITDB4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB4/PATCHTST/seed0/MITDB4/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB1/TIMESNET/seed0/MITDB1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB5/ITRANSFORMER/seed0/MITDB5/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB5/MLP/seed0/MITDB5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB5/PATCHTST/seed0/MITDB5/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB2/TIMESNET/seed0/MITDB2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/CATCH/seed0/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/CATCH/seed1/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/CATCH/seed2/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed0/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed0/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed1/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed1/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed2/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/ITRANSFORMER/seed2/P-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/C-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/C-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/D-14/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/D-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/D-16/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/F-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/F-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/F-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/F-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/M-7/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/MSL/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/P-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/P-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/P-14/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/P-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/S-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed0/T-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/C-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/C-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/D-14/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/D-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/D-16/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/F-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/F-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/F-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/F-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/M-7/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/MSL/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/P-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/P-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/P-14/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/P-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/S-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/T-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/T-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/T-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/T-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed1/T-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/C-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/C-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/D-14/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/D-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/D-16/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/F-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/F-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/F-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/F-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/M-7/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/MSL/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/P-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/P-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/P-14/checkpoint_best.pth
+OK 0.005->0.002 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/P-15/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/S-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/T-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/T-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/T-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/T-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/MLP/seed2/T-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed0/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed0/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed1/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed1/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed2/MSL/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/PATCHTST/seed2/P-15/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB3/TIMESNET/seed0/MITDB3/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB4/TIMESNET/seed0/MITDB4/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MITDB5/TIMESNET/seed0/MITDB5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/P-15/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/MSL/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/OPP3/ITRANSFORMER/seed0/OPP3/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/MSL/checkpoint_best.pth
+OK 0.094->0.031 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/OPP3/MLP/seed0/OPP3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/OPP3/PATCHTST/seed0/OPP3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/CATCH/seed0/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/CATCH/seed1/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/CATCH/seed2/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/ITRANSFORMER/seed0/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/ITRANSFORMER/seed1/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/ITRANSFORMER/seed2/PSM/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/MLP/seed0/PSM/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/MLP/seed1/PSM/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/MLP/seed2/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/PATCHTST/seed0/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/PATCHTST/seed1/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/PATCHTST/seed2/PSM/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/TIMESNET/seed0/PSM/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/MSL/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/P-15/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/CATCH/seed0/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/CATCH/seed1/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/CATCH/seed2/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/ITRANSFORMER/seed0/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/ITRANSFORMER/seed1/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/ITRANSFORMER/seed2/PUMP/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/MLP/seed0/PUMP/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/MLP/seed1/PUMP/checkpoint_best.pth
+OK 0.003->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/MLP/seed2/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/PATCHTST/seed0/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/PATCHTST/seed1/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/PATCHTST/seed2/PUMP/checkpoint_best.pth
+OK 3.615->1.212 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/OPP3/TIMESNET/seed0/OPP3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/TIMESNET/seed1/PSM/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PSM/TIMESNET/seed2/PSM/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/CATCH/seed0/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/CATCH/seed1/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/CATCH/seed2/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed0/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed0/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed1/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed1/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed2/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/ITRANSFORMER/seed2/T-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/A-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/B-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/D-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/E-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/F-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/F-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/F-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/G-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/P-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/P-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/P-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/P-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/R-1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/SMAP/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed0/T-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/A-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/B-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/D-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/E-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/F-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/F-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/F-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/G-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/P-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/P-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/P-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/P-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/R-1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/SMAP/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed1/T-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/A-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/B-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/D-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-10/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-11/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-12/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-13/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-5/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-8/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/E-9/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/F-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/F-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/F-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-2/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-6/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/G-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/P-1/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/P-3/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/P-4/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/P-7/checkpoint_best.pth
+SKIP_RECENT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/R-1/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/SMAP/checkpoint_best.pth
+OK 0.001->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/MLP/seed2/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed0/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed0/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed1/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed1/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed2/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/PATCHTST/seed2/T-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/TIMESNET/seed0/PUMP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/T-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/TIMESNET/seed1/PUMP/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/PUMP/TIMESNET/seed2/PUMP/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/SMAP/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/SMAP/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed0/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed1/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/CATCH/seed2/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/T-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed0/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed1/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/ITRANSFORMER/seed2/machine-3-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-1-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-2-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-11/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-1-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed0/machine-3-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-2-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-11/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed1/machine-3-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-1-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-2-9/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-11/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-1/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-2/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-10/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-3/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-6/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-5/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-4/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-7/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-8/checkpoint_best.pth
+OK 0.002->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/MLP/seed2/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed0/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed1/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-1-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-3/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-2-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-11/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-10/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-5/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/PATCHTST/seed2/machine-3-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-1-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-2-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed0/machine-3-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-1-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-2-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed1/machine-3-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-1-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-2-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB1/ITRANSFORMER/seed0/SVDB1/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB1/MLP/seed0/SVDB1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB1/PATCHTST/seed0/SVDB1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB2/ITRANSFORMER/seed0/SVDB2/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB2/MLP/seed0/SVDB2/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB2/PATCHTST/seed0/SVDB2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-8/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB4/ITRANSFORMER/seed0/SVDB4/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB4/MLP/seed0/SVDB4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB4/PATCHTST/seed0/SVDB4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMD/TIMESNET/seed2/machine-3-9/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB6/ITRANSFORMER/seed0/SVDB6/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB6/MLP/seed0/SVDB6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB6/PATCHTST/seed0/SVDB6/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB1/TIMESNET/seed0/SVDB1/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB7/ITRANSFORMER/seed0/SVDB7/checkpoint_best.pth
+OK 0.000->0.000 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB7/MLP/seed0/SVDB7/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB7/PATCHTST/seed0/SVDB7/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB6/TIMESNET/seed0/SVDB6/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/CATCH/seed0/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/CATCH/seed1/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/CATCH/seed2/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/ITRANSFORMER/seed0/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/ITRANSFORMER/seed1/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/ITRANSFORMER/seed2/SWaT/checkpoint_best.pth
+OK 0.004->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/MLP/seed0/SWaT/checkpoint_best.pth
+OK 0.004->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/MLP/seed1/SWaT/checkpoint_best.pth
+OK 0.004->0.001 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/MLP/seed2/SWaT/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB4/TIMESNET/seed0/SVDB4/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/PATCHTST/seed0/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/PATCHTST/seed1/SWaT/checkpoint_best.pth
+SKIP_NOOPT /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/PATCHTST/seed2/SWaT/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB2/TIMESNET/seed0/SVDB2/checkpoint_best.pth
+OK 3.609->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SVDB7/TIMESNET/seed0/SVDB7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/TIMESNET/seed0/SWaT/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/TIMESNET/seed1/SWaT/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SWaT/TIMESNET/seed2/SWaT/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/D-15/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/D-14/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/F-4/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/D-16/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/D-15/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/D-16/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/F-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/F-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/F-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/F-7/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/F-8/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/F-8/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/M-1/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/M-1/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/M-2/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/M-3/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/M-3/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/M-3/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/M-4/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/M-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/M-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/M-6/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/M-6/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/M-7/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/P-10/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/P-10/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/P-10/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/P-11/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/P-14/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/P-14/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/S-2/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/S-2/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/T-12/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/T-13/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/T-13/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/T-13/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed2/T-4/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed0/T-5/checkpoint_best.pth
+OK 3.611->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/MSL/TIMESNET/seed1/T-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/A-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/A-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/A-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/A-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/A-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/A-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/A-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/A-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/A-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/B-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/B-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-13/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/D-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/D-8/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/D-9/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-1/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-10/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-11/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-12/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-12/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-13/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-2/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-3/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-4/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed2/E-5/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-6/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed0/E-7/checkpoint_best.pth
+OK 3.610->1.210 GB /data/datasets/zpz/warehouse/TSA/results/_backbones/SMAP/TIMESNET/seed1/E-7/checkpoint_best.pth

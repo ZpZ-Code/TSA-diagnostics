@@ -1,0 +1,6 @@
+chfull_MSL_C-1_TIMESNET_s0.log
+chfull_MSL_C-1_TIMESNET_s1.log
+chfull_MSL_C-1_TIMESNET_s2.log
+chfull_MSL_C-2_TIMESNET_s0.log
+chfull_MSL_C-2_TIMESNET_s1.log
+chfull_MSL_C-2_TIMESNET_s2.log
