@@ -1,0 +1,21 @@
+{
+ "ds": "MSL",
+ "entity": "P-15",
+ "backbone": "ITRANSFORMER",
+ "seed": 0,
+ "det": 1,
+ "sec": 7.8,
+ "n_batches": 12,
+ "n_items": 45,
+ "n_items_identical": 45,
+ "items_differ": {},
+ "K1b_online_vs_independent_test": 0,
+ "K1b_units_test": 156585,
+ "K1b_online_vs_independent_val": 0,
+ "K1b_units_val": 40040,
+ "score_recon_maxabs": 0.0,
+ "auth_flip_vs_G2_frac": 0.021841172526104034,
+ "nondeterministic_ops": [
+  "median CUDA with indices output"
+ ]
+}

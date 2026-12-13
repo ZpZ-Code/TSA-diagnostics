@@ -1,0 +1,21 @@
+{
+ "ds": "SMAP",
+ "entity": "T-3",
+ "backbone": "ITRANSFORMER",
+ "seed": 0,
+ "det": 1,
+ "sec": 10.4,
+ "n_batches": 34,
+ "n_items": 45,
+ "n_items_identical": 45,
+ "items_differ": {},
+ "K1b_online_vs_independent_test": 0,
+ "K1b_units_test": 214250,
+ "K1b_online_vs_independent_val": 0,
+ "K1b_units_val": 14175,
+ "score_recon_maxabs": 0.0,
+ "auth_flip_vs_G2_frac": 0.020060676779463243,
+ "nondeterministic_ops": [
+  "median CUDA with indices output"
+ ]
+}

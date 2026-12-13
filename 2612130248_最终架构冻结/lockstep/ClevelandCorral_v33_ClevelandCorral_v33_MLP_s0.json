@@ -1,0 +1,21 @@
+{
+ "ds": "ClevelandCorral_v33",
+ "entity": "ClevelandCorral_v33",
+ "backbone": "MLP",
+ "seed": 0,
+ "det": 1,
+ "sec": 20.3,
+ "n_batches": 58,
+ "n_items": 45,
+ "n_items_identical": 45,
+ "items_differ": {},
+ "K1b_online_vs_independent_test": 0,
+ "K1b_units_test": 102249,
+ "K1b_online_vs_independent_val": 0,
+ "K1b_units_val": 20405,
+ "score_recon_maxabs": 0.0,
+ "auth_flip_vs_G2_frac": 0.08739449774569923,
+ "nondeterministic_ops": [
+  "median CUDA with indices output"
+ ]
+}
